@@ -1,5 +1,17 @@
 GitHub Repo: https://github.com/colepatrick/csci-4750-course-project
 
+commit 3725f9ff83c2263e2f239e321ce61f5beb926cb8 (HEAD -> main, origin/main, origin/HEAD)
+Author: GitCole <95265488+colepatrick@users.noreply.github.com>
+Date:   Sat Dec 5 14:26:31 2026 -0600
+
+    Add comments to notebook code
+
+commit b24783bebdfeff49302561721dfa3b2c8991069b
+Author: GitCole <95265488+colepatrick@users.noreply.github.com>
+Date:   Sat Dec 5 13:16:33 2026 -0600
+
+    Add work log (commit history)
+
 commit 7fd3fb336e15a1835cb19d0f0216405e34207bbe (HEAD -> main)
 Author: GitCole <95265488+colepatrick@users.noreply.github.com>
 Date:   Sat Dec 5 13:11:52 2026 -0600
