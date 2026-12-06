@@ -1,6 +1,24 @@
 GitHub Repo: https://github.com/colepatrick/csci-4750-course-project
 
-commit 3725f9ff83c2263e2f239e321ce61f5beb926cb8 (HEAD -> main, origin/main, origin/HEAD)
+commit 33c54eb3a7d55a052ca97280657808a1206ce73f (HEAD -> main, origin/main, origin/HEAD)
+Author: GitCole <95265488+colepatrick@users.noreply.github.com>
+Date:   Sun Dec 6 02:00:25 2026 -0600
+
+    Add random search, revise wordings throughout, add confidence interval to custom game
+
+commit af5cb784998c5deb021eba78aa71cf910e297e56
+Author: GitCole <95265488+colepatrick@users.noreply.github.com>
+Date:   Sat Dec 5 18:48:14 2026 -0600
+
+    Add Unknown for categories instead of assuming most common one, print top 5 most important categorical values
+
+commit 3d53b57833daad6e34cfeae913ef74f4681a5238
+Author: GitCole <95265488+colepatrick@users.noreply.github.com>
+Date:   Sat Dec 5 16:42:22 2026 -0600
+
+    Update work log
+
+commit 3725f9ff83c2263e2f239e321ce61f5beb926cb8
 Author: GitCole <95265488+colepatrick@users.noreply.github.com>
 Date:   Sat Dec 5 14:26:31 2026 -0600
 
@@ -12,13 +30,13 @@ Date:   Sat Dec 5 13:16:33 2026 -0600
 
     Add work log (commit history)
 
-commit 7fd3fb336e15a1835cb19d0f0216405e34207bbe (HEAD -> main)
+commit 7fd3fb336e15a1835cb19d0f0216405e34207bbe
 Author: GitCole <95265488+colepatrick@users.noreply.github.com>
 Date:   Sat Dec 5 13:11:52 2026 -0600
 
     Add sales-scale MAE to model evaluation, report held-out mean absolute error in millions of copies for global and regional models alongside log-scale metrics, and clarified how to interpret the scores
 
-commit 4adff6954e1b84fa0e908a586b55f905b5f43d47 (origin/main, origin/HEAD)
+commit 4adff6954e1b84fa0e908a586b55f905b5f43d47
 Author: GitCole <95265488+colepatrick@users.noreply.github.com>
 Date:   Thu Dec 3 01:18:51 2026 -0600
 
